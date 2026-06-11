@@ -1,0 +1,16 @@
+2026-06-11 08:00:01,123 INFO  [main] Application starting up, version 2.4.1
+2026-06-11 08:00:02,456 DEBUG [main] Loading configuration from /etc/app/config.yaml
+2026-06-11 08:00:03,789 INFO  [main] Connected to database at 10.0.0.5:5432
+2026-06-11 08:00:05,001 INFO  [worker-1] Processing job 1001
+2026-06-11 08:00:06,002 INFO  [worker-2] Processing job 1002
+2026-06-11 08:00:07,003 WARN  [worker-1] Job 1001 took longer than expected: 2150 ms
+2026-06-11 08:15:10,004 INFO  [worker-1] Processing job 1003
+2026-06-11 08:15:11,005 ERROR [worker-2] Failed to connect to service at 10.0.0.9:8080: connection refused
+2026-06-11 08:15:12,006 ERROR [worker-2] Failed to connect to service at 10.0.0.9:8080: connection refused
+2026-06-11 08:15:13,007 INFO  [worker-2] Retrying request 7f3a2b1c-1234-4abc-9def-0123456789ab
+2026-06-11 09:01:14,008 ERROR [worker-3] Timeout waiting for response from upstream (5000 ms)
+2026-06-11 09:01:15,009 WARN  [scheduler] Queue depth is 152, above threshold 100
+2026-06-11 09:01:16,010 INFO  [worker-1] Processing job 1004
+2026-06-11 09:30:17,011 CRITICAL [main] Out of memory: heap usage 0x7fffffff exceeded limit
+2026-06-11 09:30:18,012 ERROR [worker-3] Timeout waiting for response from upstream (5000 ms)
+2026-06-11 09:30:19,013 INFO  [main] Shutting down gracefully
